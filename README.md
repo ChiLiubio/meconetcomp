@@ -30,6 +30,7 @@ devtools::install_github("ChiLiubio/meconetcomp")
 The [MecoToolkit](https://mecotoolkit.com/) app has been developed for interactive microbiome data analysis on the local computer. 
 No package/resource configuration is required.
 All the functions in meconetcomp has been implemented in the network analysis part of MecoToolkit app (https://mecotoolkit.com/).
+For more details on the project architecture, skills, and other information, please refer to the repository README (https://github.com/ChiLiubio/MecoToolkit).
 
 
 ## Tutorial
